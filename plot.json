@@ -1,0 +1,653 @@
+{
+ "geoms": {
+ "geom1_path_walk": {
+ "geom": "path",
+"classed": "geom1_path_walk",
+"aes": {
+"x": "x",
+"y": "y",
+"colour": "particle",
+"group": "particle",
+"showSelected1": "display_step",
+"showSelected2": "particle"
+},
+"params": {
+ "lineend": "butt",
+"linejoin": "round",
+"linemitre":        1,
+"na.rm": false,
+"na.rm": false,
+"alpha":      0.6,
+"showSelected": [ "display_step", "particle" ],
+"help_showSelected": [ "display_step", "particle" ] 
+},
+"types": {
+"colour": "rgb",
+"x": "numeric",
+"y": "numeric",
+"group": "character",
+"showSelected1": "integer",
+"showSelected2": "factor",
+"PANEL": "integer"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1",
+"showSelected2",
+"group" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected2" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom2_point_walk": {
+ "geom": "point",
+"classed": "geom2_point_walk",
+"aes": {
+"x": "x",
+"y": "y",
+"colour": "particle",
+"showSelected1": "display_step",
+"showSelected2": "particle"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        3,
+"showSelected": [ "display_step", "particle" ],
+"help_showSelected": [ "display_step", "particle" ] 
+},
+"types": {
+"colour": "rgb",
+"x": "numeric",
+"y": "numeric",
+"showSelected1": "integer",
+"showSelected2": "factor",
+"PANEL": "integer",
+"group": "character",
+"fill": "rgb"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1",
+"showSelected2" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected2" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom3_tallrect_msd": {
+ "geom": "tallrect",
+"classed": "geom3_tallrect_msd",
+"aes": {
+"xmin": "step - 0.4",
+"xmax": "step + 0.4",
+"clickSelects": "display_step"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"alpha":      0.2,
+"clickSelects": "display_step",
+"help_clickSelects": "display_step" 
+},
+"types": {
+"xmin": "numeric",
+"xmax": "numeric",
+"clickSelects": "integer",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom4_line_msd": {
+ "geom": "line",
+"classed": "geom4_line_msd",
+"aes": {
+"x": "step",
+"y": "msd"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "#18181B" 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom5_point_msd": {
+ "geom": "point",
+"classed": "geom5_point_msd",
+"aes": {
+"x": "step",
+"y": "msd",
+"clickSelects": "display_step"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "#047857",
+"size":        3,
+"clickSelects": "display_step",
+"help_clickSelects": "display_step" 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"clickSelects": "integer",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+} 
+},
+"time": {
+ "variable": "display_step",
+"ms":      500,
+"sequence": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25" ] 
+},
+"selectors": {
+ "particle": {
+ "type": "multiple",
+"legend": true,
+"is.variable.value": false,
+"showSelected": true,
+"selected": [ "1", "2", "3", "4", "5" ],
+"levels": [ "1", "2", "3", "4", "5" ],
+"update": [
+ "geom1_path_walk",
+"geom2_point_walk" 
+] 
+},
+"display_step": {
+ "is.variable.value": false,
+"type": "single",
+"showSelected": true,
+"clickSelects": true,
+"selected": "1",
+"levels": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25" ],
+"update": [
+ "geom1_path_walk",
+"geom2_point_walk",
+"geom3_tallrect_msd",
+"geom5_point_msd" 
+] 
+} 
+},
+"plots": {
+ "walk": {
+ "panel_margin_lines":     0.27,
+"legend": {
+ "particle": {
+ "guide": "legend",
+"geoms": [ "path", "point" ],
+"title": "particle",
+"class": "particle",
+"selector": "particle",
+"is_discrete": true,
+"legend_type": "colour",
+"text_size": "9.6pt",
+"title_size": "12pt",
+"entries": [
+ {
+ "pathcolour": "#A1A1AA",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"pathalpha":      0.6,
+"label": "5",
+"pointcolour": "#A1A1AA",
+"pointshape":       19,
+"pointsize":        3,
+"pointstroke":      0.5 
+},
+{
+ "pathcolour": "#71717A",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"pathalpha":      0.6,
+"label": "4",
+"pointcolour": "#71717A",
+"pointshape":       19,
+"pointsize":        3,
+"pointstroke":      0.5 
+},
+{
+ "pathcolour": "#52525B",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"pathalpha":      0.6,
+"label": "3",
+"pointcolour": "#52525B",
+"pointshape":       19,
+"pointsize":        3,
+"pointstroke":      0.5 
+},
+{
+ "pathcolour": "#18181B",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"pathalpha":      0.6,
+"label": "2",
+"pointcolour": "#18181B",
+"pointshape":       19,
+"pointsize":        3,
+"pointstroke":      0.5 
+},
+{
+ "pathcolour": "#047857",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"pathalpha":      0.6,
+"label": "1",
+"pointcolour": "#047857",
+"pointshape":       19,
+"pointsize":        3,
+"pointstroke":      0.5 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#FFFFFF",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": {
+ "fill": "transparent",
+"colour": "#7F7F7F",
+"size":      0.5,
+"linetype":        1 
+},
+"grid_major": {
+ "colour": "#E5E5E5",
+"size":      0.2,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       -3,
+       0,
+       3 
+] 
+],
+"y": [
+ [
+     -2.5,
+       0,
+     2.5,
+       5 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FAFAFA",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+     -4.5,
+      -3,
+    -1.5,
+       0,
+     1.5,
+       3,
+     4.5 
+] 
+],
+"y": [
+ [
+    -3.75,
+    -2.5,
+   -1.25,
+       0,
+    1.25,
+     2.5,
+    3.75,
+       5 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+       -3,
+       0,
+       3 
+],
+"xlab": [
+ "-3",
+"0",
+"3" 
+],
+"xrange": [    -5.72,     5.72 ],
+"xline": false,
+"xticks": true,
+"y": [
+     -2.5,
+       0,
+     2.5,
+       5 
+],
+"ylab": [
+ "-2.5",
+"0.0",
+"2.5",
+"5.0" 
+],
+"yrange": [ -4.915397, 5.278723 ],
+"yline": false,
+"yticks": true 
+},
+"xtitle": "x",
+"strip_text_xsize": "12pt",
+"xsize": "12pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "y",
+"strip_text_ysize": "12pt",
+"ysize": "12pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "-3",
+"0",
+"3" 
+],
+"ylabs": [
+ "-2.5",
+"0.0",
+"2.5",
+"5.0" 
+],
+"title": "2D Brownian motion",
+"title_size": "14.4pt",
+"options": {
+ "width":      400,
+"height":      400 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom1_path_walk",
+"geom2_point_walk" 
+] 
+},
+"msd": {
+ "panel_margin_lines":     0.27,
+"legend": {},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#FFFFFF",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": {
+ "fill": "transparent",
+"colour": "#7F7F7F",
+"size":      0.5,
+"linetype":        1 
+},
+"grid_major": {
+ "colour": "#E5E5E5",
+"size":      0.2,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+        1,
+       3,
+       5,
+       7,
+       9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25 
+] 
+],
+"y": [
+ [
+        0,
+       5,
+      10,
+      15 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FAFAFA",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+        0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26 
+] 
+],
+"y": [
+ [
+        0,
+     2.5,
+       5,
+     7.5,
+      10,
+    12.5,
+      15 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+        1,
+       3,
+       5,
+       7,
+       9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25 
+],
+"xlab": [
+ "1",
+"3",
+"5",
+"7",
+"9",
+"11",
+"13",
+"15",
+"17",
+"19",
+"21",
+"23",
+"25" 
+],
+"xrange": [    -0.64,    26.64 ],
+"xline": false,
+"xticks": true,
+"y": [
+        0,
+       5,
+      10,
+      15 
+],
+"ylab": [
+ "0",
+"5",
+"10",
+"15" 
+],
+"yrange": [ -0.8323493, 17.47934 ],
+"yline": false,
+"yticks": true 
+},
+"xtitle": "Step",
+"strip_text_xsize": "12pt",
+"xsize": "12pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "MSD",
+"strip_text_ysize": "12pt",
+"ysize": "12pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "1",
+"3",
+"5",
+"7",
+"9",
+"11",
+"13",
+"15",
+"17",
+"19",
+"21",
+"23",
+"25" 
+],
+"ylabs": [
+ "0",
+"5",
+"10",
+"15" 
+],
+"title": "Mean squared displacement by step",
+"title_size": "14.4pt",
+"options": {
+ "width":      400,
+"height":      400 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom3_tallrect_msd",
+"geom4_line_msd",
+"geom5_point_msd" 
+] 
+} 
+},
+"source": "https://github.com/AditiSah05/animint2-gsoc-tests/blob/main/medium/brownian_motion.R",
+"title": "Brownian Motion" 
+}
